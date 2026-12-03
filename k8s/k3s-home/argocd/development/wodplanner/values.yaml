@@ -5,6 +5,7 @@ defaultPodOptions:
     - name: ghcr-secret
 controllers:
   wodplanner:
+    replicas: 0
     strategy: RollingUpdate
     containers:
       app:
@@ -40,7 +41,7 @@ controllers:
       schedule: "0 1 * * *"
       startingDeadlineSeconds: 30
       successfulJobsHistory: 0
-      suspend: false
+      suspend: true
     type: cronjob
     containers:
       app:
