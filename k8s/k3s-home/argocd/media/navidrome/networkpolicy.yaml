@@ -13,9 +13,6 @@ spec:
             k8s:io.kubernetes.pod.namespace: navidrome
     - toEndpoints:
         - matchLabels:
-            k8s:io.kubernetes.pod.namespace: audiomuse
-    - toEndpoints:
-        - matchLabels:
             k8s:io.kubernetes.pod.namespace: kube-system
             k8s:k8s-app: kube-dns
       toPorts:
