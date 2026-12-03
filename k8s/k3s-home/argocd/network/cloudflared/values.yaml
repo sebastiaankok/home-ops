@@ -1,7 +1,7 @@
 ---
 controllers:
   cloudflared:
-    replicas: 2
+    replicas: 0
     strategy: RollingUpdate
     containers:
       app:
