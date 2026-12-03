@@ -1,5 +1,11 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "policies": [
+    { "action": "tool.use", "resource": "shell:sops *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:*/sops *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:sudo sops *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:sudo */sops *", "effect": "deny" }
+  ],
   "mcp": {
     "argocd": {
       "type": "local",
