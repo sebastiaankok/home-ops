@@ -7,7 +7,7 @@ controllers:
       app:
         image:
           repository: ghcr.io/mbround18/valheim
-          tag: 3.8.15@sha256:a6e5895469da53357846c2ba0868ed3f88b270a66e9393f9ac4d23de00fe8e45
+          tag: 3.9.3@sha256:d203525e3c138af99678f2d37473324dbedbaebec50cd486d832275f1e073c70
         probes:
           liveness:
             enabled: false
