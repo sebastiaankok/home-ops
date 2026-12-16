@@ -64,7 +64,6 @@
 
     # databases
     postgresql
-    minio-client
     kafkactl
 
     ## containers
