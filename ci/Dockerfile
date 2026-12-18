@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM ghcr.io/home-operations/actions-runner:2.339.0
+FROM ghcr.io/home-operations/actions-runner:2.339.1
 USER root
 RUN \
     apt-get -qq update && \
