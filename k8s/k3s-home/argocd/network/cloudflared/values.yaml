@@ -7,7 +7,7 @@ controllers:
       app:
         image:
           repository: mirror.gcr.io/cloudflare/cloudflared
-          tag: 2026.11.1@sha256:e613aadbc2d9511785d2e67a86b0c8ac18dd63a3f9af0d06faf04cbfdcb35f2d
+          tag: 2026.12.1@sha256:f982e967f083fdb1c6da08954f21e839e117c269f914ec84bfb364f944788cc7
         args:
           - tunnel
           - run
