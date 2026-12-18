@@ -24,9 +24,9 @@
         "*" = "#b4befe";
       };
       git = {
-        pagers = [
-          { pager = "delta --dark --paging=never --syntax-theme=\"Catppuccin Mocha\""; }
-          { pager = "delta --dark --paging=never --side-by-side --syntax-theme=\"Catppuccin Mocha\""; }
+        diffRenderers = [
+          { command = "delta --dark --paging=never --syntax-theme=\"Catppuccin Mocha\""; }
+          { command = "delta --dark --paging=never --side-by-side --syntax-theme=\"Catppuccin Mocha\""; }
         ];
       };
     };
