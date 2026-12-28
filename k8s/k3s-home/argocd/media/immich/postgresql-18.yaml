@@ -71,16 +71,16 @@ spec:
       ensure: present
     - name: cube
       ensure: present
----
-apiVersion: postgresql.cnpg.io/v1
-kind: ScheduledBackup
-metadata:
-  name: immich-postgresql-18-backup-schedule
-spec:
-  schedule: "0 0 0 * * *"
-  backupOwnerReference: self
-  method: plugin
-  pluginConfiguration:
-    name: barman-cloud.cloudnative-pg.io
-  cluster:
-    name: immich-postgresql-18
+# ---
+# apiVersion: postgresql.cnpg.io/v1
+# kind: ScheduledBackup
+# metadata:
+#   name: immich-postgresql-18-backup-schedule
+# spec:
+#   schedule: "0 0 0 * * *"
+#   backupOwnerReference: self
+#   method: plugin
+#   pluginConfiguration:
+#     name: barman-cloud.cloudnative-pg.io
+#   cluster:
+#     name: immich-postgresql-18
