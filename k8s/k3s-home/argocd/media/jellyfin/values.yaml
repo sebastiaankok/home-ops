@@ -64,6 +64,7 @@ route:
       gethomepage.dev/widget.url: "https://jellyfin.otohgunga.nl"
       gethomepage.dev/widget.key: '{{ "{{HOMEPAGE_VAR_JELLYFIN_API_KEY}}" }}'
       gethomepage.dev/widget.type: "jellyfin"
+      gethomepage.dev/widget.version: "2"
     parentRefs:
       - name: internal
         namespace: kube-system
