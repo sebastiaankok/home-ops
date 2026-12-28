@@ -275,6 +275,10 @@ export AIDER_SHOW_MODEL_WARNINGS="False"
 export AIDER_CODE_THEME="monokai"
 
 export PATH=/Users/$USER/.opencode/bin:$PATH
+
+export PATH=/Users/$USER/projects/games/tools/swallowtail:$PATH
+
+export PATH=/Applications/Godot_mono.app/Contents/MacOS:$PATH
 # SOPS
 export SOPS_AGE_KEY_FILE="$HOME/.config/sops/age/keys.txt"
 
